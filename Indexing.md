@@ -1,4 +1,4 @@
-### The `\Index{}` command
+### The \Index{} command
 
 For general advice on indexing see [`README-index.txt`](https://github.com/benjann/robregbk/blob/master/README-index.txt) (by Stata Press) in the home directory. To make indexing easier, however, `author.sty` provides an additional `\Index{}` command.
 
