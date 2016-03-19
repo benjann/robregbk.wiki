@@ -1,3 +1,5 @@
+### The `\Index{}` command
+
 For general advice on indexing see [`README-index.txt`](https://github.com/benjann/robregbk/blob/master/README-index.txt) (by Stata Press) in the home directory. To make indexing easier, however, `author.sty` provides an additional `\Index{}` command.
 
 With that command you can simply type
@@ -30,8 +32,10 @@ instead of
     ...
     \index{subject}{influence function|)}
 
-If you want to use `\Index{}` without actually creating the index entries, simply define the command as
+### When working on a new chapter that is not yet integrated into the book
+
+It is a good idea to take care of indexing while writing. To make the `\Index{}` command available, add definition
 
     \newcommand{\Index}[2][]{#2}
 
-The command will then only print the provided word but do nothing else.
+to the preamble of the document. You can then use `\Index{}` in the text without causing an error in LaTeX. The command will not do anything (apart from printing the provided word). However, once the new chapter is included into the book, `\Index{}` has a new definition and will add the specified term to the index.
