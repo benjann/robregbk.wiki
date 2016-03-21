@@ -31,3 +31,9 @@ command    | description           | example
 `\I`       | indicator function    | `\I(x<y)`
 `\sign`    | sign operator         | `\sign(x)`
 `\med`     | median operator       | `\med(X)`
+
+### Comments
+
+To leave comments, use the `todo{}` command. This prints a comment box in the margin of the page.
+
+Furthermore, you can also use the `\alert{}` command to leave inline comments. Everything included in `\alert{}` will be printed in red.
