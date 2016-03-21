@@ -4,7 +4,7 @@ here are some notes about how to work on the book.
 
 ### Set up GitHub
 
-I suggest you install the [GitHub Desktop](https://desktop.github.com/) program (also see [here](https://help.github.com/desktop/guides/getting-started/) for installation instructions). After installing, open the program and you should then be able to add the robregbk project (I think it's called "cloning"). You will need to specify where you want to store the project on your computer. Maybe also see [here](https://help.github.com/desktop/guides/contributing/). Possibly, the easiest way is to go to [https://github.com/benjann/robregbk](https://github.com/benjann/robregbk) and then click on the button that has a monitor and an arrow on it (next to the "Download ZIP" button).
+I suggest you install the [GitHub Desktop](https://desktop.github.com/) program (also see [here](https://help.github.com/desktop/guides/getting-started/) for installation instructions). After installing, open the program and you should then be able to add the robregbk project (I think it's called "cloning"). You will need to specify where you want to store the project on your computer. Maybe also see [here](https://help.github.com/desktop/guides/contributing/). Possibly, the easiest way is to go to [https://github.com/benjann/robregbk](https://github.com/benjann/robregbk) in your browser and then click on the button that has a monitor and an arrow on it (next to the "Download ZIP" button).
 
 ### Start a new branch to make revisions
 
