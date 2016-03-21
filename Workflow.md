@@ -37,13 +37,13 @@ At the beginning of each `.texdoc` file, there is a `texdoc init` command that s
 
 Note the `nodo` option. This tells texdoc not to rerun the Stata sections (graphs, examples and such). If you only work on the text, the `nodo` option is great. However, if you work on the Stata sections or for example change the order of Stata sections, you will need to process the file at least once without the `nodo` option.
 
-The `stbook` contains all files of the book. If you want to compile the PDF of the book you need to apply your LaTeX compiler to `main.tex` in `stbook` (however, do not change the contents of `main.tex`).
+The `stbook` folder contains all files of the book. If you want to compile the PDF of the book you need to apply your LaTeX compiler to `main.tex` in `stbook` (however, do not change the contents of `main.tex`).
 
 In general, you will just work on the files in `do` and will not need to do anything to the files in `stbook`. However, here's a list of files in `stbook` that you may need to edit:
 
 * `main.bib`: the bibliography (I use BibDesk to edit the file, but you may also directly edit the file in a text editor)
 * `author.sty`: custom LaTeX settings
-* `main_inc.tex`: which chapters to include in the bool
+* `main_inc.tex`: which chapters to include in the book
 * `title.tex`: the title page
 * `acknowledge.tex`: acknowledgements page
 * `preface.tex`: the preface
@@ -54,4 +54,4 @@ In general, you will just work on the files in `do` and will not need to do anyt
 * `part4.tex`: title page of part 4
 * `appendix.tex`: the Appendix
 
-All other files in `stbook` should not be edited.
+All other files in `stbook` should not need editing.
