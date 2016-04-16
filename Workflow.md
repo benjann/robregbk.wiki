@@ -20,9 +20,10 @@ Conflicts can occur if we work on the same chapter simultaneously in different b
 
 Please **do not** use Scientific Workplace or similar to work on any of the files as this will mess up the files. Use a regular text editor (TextMate, WinEdt, or whatever). The files are in UTF-8, do not change the encoding.
 
-You will need the latest Stata `texdoc` version installed. In Stata type
+You will need the latest Stata `texdoc` version installed (as well as `sjlatex`, which is required by `texdoc`). In Stata type
 
     . ssc install texdoc, replace
+    . net install sjlatex, from(http://www.stata-journal.com/production) replace
 
 The robustbk project has two folders `do` and `stbook`. The `do` folder contains the `.texdoc` files (and some Stata datasets). The `.texdoc` files are the source files for the chapters. These are the files you have to work on! For example, if you want to make changes to chapter 2, work on `chapter2.texdoc` using a text editor (that is, **do not** directly work on `chapter2.tex` in the `stbook` folder). After having made your changes, open Stata, change to the appropriate directory and type
 
