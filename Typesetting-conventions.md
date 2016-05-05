@@ -11,7 +11,7 @@ The following lists contains some conventions for math typesetting. The conventi
 * use upright Var(...) and Cov(...) for variance and covariance, i.e. type `\mathrm{Var}(...)` and `\mathrm{Cov}(...)`
 * use mathcal N for normal distribution, i.e. type `\mathcal{N}(...)`
 * use upright Pr(...) for probability, i.e. type `\Pr(...)`
-* use ′ for both transposition, as in `\stvec{x}'`, and first derivative, as in `F'(x)`
+* use `^t` for transposition, as in `\stvec{x}^t`, and ' for first derivative, as in `F'(x)`
 * use of parentheses 
   * parentheses ( ): grouping/order of operations, functions, open intervals
   * square brackets [ ]: matrices, closed intervals
